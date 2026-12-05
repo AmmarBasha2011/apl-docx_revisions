@@ -1,0 +1,20 @@
+{
+  "name": "docx_revisions",
+  "package": "docx-revisions",
+  "version": "1.0.0",
+  "title": "مكتبة docx_revisions — مكتبة docx_revisions للغة APL للغة APL",
+  "description": "مكتبة docx_revisions للغة APL. كلمات عربية للغة APL تلف حزمة docx_revisions.",
+  "entry": "docx_revisions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docx-revisions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docx_revisions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docx_revisions"
+}
